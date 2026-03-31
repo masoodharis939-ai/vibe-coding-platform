@@ -40,7 +40,7 @@ export function Footer() {
               <div className="flex items-center gap-2">
                 <Mail className="size-4 shrink-0" />
                 <a href="mailto:info@suissio.com" className="hover:text-primary-foreground transition-colors">
-                  info@suissio.com
+                  management@suissioholdings.com
                 </a>
               </div>
             </div>
