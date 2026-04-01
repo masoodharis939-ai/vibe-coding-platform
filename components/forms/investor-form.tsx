@@ -143,20 +143,37 @@ export function InvestorForm({ className }: { className?: string }) {
         />
       </div>
 
-      <Button type="submit" className="w-full" size="lg" disabled={isSubmitting}>
-        {isSubmitting ? (
-          <>
-            <Loader2 className="size-4 animate-spin" />
-            Submitting...
-          </>
-        ) : (
-          "Submit Investor Inquiry"
-        )}
-      </Button>
+   <div className="space-y-4">
+  <div className="flex items-start space-x-3">
+    <input
+      id="sms-consent"
+      type="checkbox"
+      required
+      className="mt-1 h-4 w-4 rounded border-gray-300"
+    />
+    <Label htmlFor="sms-consent" className="text-sm leading-6 text-muted-foreground">
+      I agree to receive SMS messages from Suissio Holdings related to my investor inquiry,
+      customer care, appointment reminders, transaction updates, and service-related
+      communications. Message frequency may vary. Message and data rates may apply.
+      Reply STOP to opt out and HELP for help. Consent is not a condition of purchase.
+    </Label>
+  </div>
 
-      <p className="text-xs text-muted-foreground text-center">
-        By submitting this form, you agree to be contacted regarding investment opportunities and related services.
-      </p>
+  <Button type="submit" className="w-full" size="lg" disabled={isSubmitting}>
+    {isSubmitting ? (
+      <>
+        <Loader2 className="size-4 animate-spin" />
+        Submitting...
+      </>
+    ) : (
+      "Submit Investor Inquiry"
+    )}
+  </Button>
+
+  <p className="text-xs text-muted-foreground text-center">
+    By submitting this form, your information will be reviewed by Suissio Holdings for investor relations purposes.
+  </p>
+</div>
     </form>
   )
 }
