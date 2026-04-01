@@ -80,23 +80,25 @@ export default function PrivacyPage() {
                 </ul>
               </div>
 
-              {/* Information Sharing */}
-              <div>
-                <h2 className="font-serif text-2xl text-foreground mb-4">Information Sharing and Disclosure</h2>
-                <p className="text-muted-foreground leading-relaxed mb-4">
-                  <strong>We do not sell your personal information to third parties.</strong>
-                </p>
-                <p className="text-muted-foreground leading-relaxed mb-4">
-                  We may share your information in the following circumstances:
-                </p>
-                <ul className="list-disc pl-6 text-muted-foreground space-y-2">
-                  <li><strong>Service Providers:</strong> With trusted third-party vendors who assist us in operating our business (e.g., email services, analytics providers, CRM systems)</li>
-                  <li><strong>Business Partners:</strong> With investment partners, lenders, or other parties as necessary to evaluate and complete real estate transactions</li>
-                  <li><strong>Legal Requirements:</strong> When required by law, court order, or governmental authority</li>
-                  <li><strong>Business Transfers:</strong> In connection with a merger, acquisition, or sale of assets</li>
-                  <li><strong>Protection:</strong> To protect our rights, property, safety, or the safety of others</li>
-                </ul>
-              </div>
+             {/* Information Sharing */}
+<div>
+  <h2 className="font-serif text-2xl text-foreground mb-4">Information Sharing and Disclosure</h2>
+  <p className="text-muted-foreground leading-relaxed mb-4">
+    <strong>We do not sell, rent, or share your personal information with third parties or affiliates for marketing or promotional purposes.</strong>
+  </p>
+  <p className="text-muted-foreground leading-relaxed mb-4">
+    <strong>Mobile opt-in data, SMS consent, and phone numbers collected for SMS purposes will not be shared with third parties or affiliates for marketing or promotional purposes.</strong>
+  </p>
+  <p className="text-muted-foreground leading-relaxed mb-4">
+    We may share your information only in the following limited circumstances:
+  </p>
+  <ul className="list-disc pl-6 text-muted-foreground space-y-2">
+    <li><strong>Service Providers:</strong> With trusted vendors who help us operate our business, such as website hosting, CRM systems, and messaging platforms, and only as necessary to provide our services</li>
+    <li><strong>Legal Requirements:</strong> When required by law, court order, or governmental authority</li>
+    <li><strong>Business Transfers:</strong> In connection with a merger, acquisition, or sale of assets</li>
+    <li><strong>Protection:</strong> To protect our rights, property, safety, or the safety of others</li>
+  </ul>
+</div>
 
               {/* Data Security */}
               <div>
@@ -109,18 +111,13 @@ export default function PrivacyPage() {
                 </p>
               </div>
 
-              {/* Communication Consent */}
-              <div>
-                <h2 className="font-serif text-2xl text-foreground mb-4">Communication Consent</h2>
-                <p className="text-muted-foreground leading-relaxed">
-                  By submitting a form on our website, you consent to being contacted by Suissio Holdings regarding 
-                  your inquiry, including communications about real estate acquisitions, investment opportunities, 
-                  career opportunities, or related services. You may opt out of marketing communications at any time 
-                  by contacting us or using the unsubscribe link in our emails. Opting out of marketing communications 
-                  does not affect transactional or service-related communications.
-                </p>
-              </div>
-
+              {/* SMS Communication Consent */}
+<div>
+  <h2 className="font-serif text-2xl text-foreground mb-4">SMS Communication Consent</h2>
+  <p className="text-muted-foreground leading-relaxed">
+    By providing your phone number through our website form and checking the consent box, you agree to receive SMS messages from Suissio Holdings related to customer care, appointment reminders, transaction updates, and service-related communications. Message frequency may vary. Message and data rates may apply. Reply STOP to opt out and HELP for help. Consent is not a condition of purchase.
+  </p>
+</div>
               {/* Cookies */}
               <div>
                 <h2 className="font-serif text-2xl text-foreground mb-4">Cookies and Tracking Technologies</h2>
@@ -203,14 +200,11 @@ export default function PrivacyPage() {
               </div>
 
               {/* Disclaimer */}
-              <div className="border-t pt-8">
-                <p className="text-sm text-muted-foreground">
-                  <strong>Disclaimer:</strong> By submitting any form on this website, you acknowledge and agree 
-                  that you may be contacted by Suissio Holdings regarding real estate acquisitions, investment 
-                  opportunities, career opportunities, referral programs, or other related services. Your submission 
-                  constitutes consent to such communications.
-                </p>
-              </div>
+<div className="border-t pt-8">
+  <p className="text-sm text-muted-foreground">
+    <strong>Disclaimer:</strong> SMS consent is collected only when you provide your phone number and affirmatively check the consent box on our forms. Consent to receive SMS messages is not a condition of purchase.
+  </p>
+</div>
             </div>
           </div>
         </div>
@@ -218,3 +212,4 @@ export default function PrivacyPage() {
     </main>
   )
 }
+
