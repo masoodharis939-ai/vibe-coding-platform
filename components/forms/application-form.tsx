@@ -116,20 +116,38 @@ export function ApplicationForm({ className }: { className?: string }) {
         />
       </div>
 
-      <Button type="submit" className="w-full" size="lg" disabled={isSubmitting}>
-        {isSubmitting ? (
-          <>
-            <Loader2 className="size-4 animate-spin" />
-            Submitting...
-          </>
-        ) : (
-          "Submit Application"
-        )}
-      </Button>
+      <div className="space-y-4">
+  <div className="flex items-start space-x-3">
+    <input
+      id="sms-consent"
+      type="checkbox"
+      required
+      className="mt-1 h-4 w-4 rounded border-gray-300"
+    />
+    <Label htmlFor="sms-consent" className="text-sm leading-6 text-muted-foreground">
+      I agree to receive SMS messages from Suissio Holdings related to my application,
+      customer care, appointment reminders, transaction updates, and service-related
+      communications. Message frequency may vary. Message and data rates may apply.
+      Reply STOP to opt out and HELP for help. Consent is not a condition of purchase.
+    </Label>
+  </div>
 
-      <p className="text-xs text-muted-foreground text-center">
-        By submitting this application, you agree to be contacted regarding career opportunities with Suissio Holdings.
-      </p>
+  <Button type="submit" className="w-full" size="lg" disabled={isSubmitting}>
+    {isSubmitting ? (
+      <>
+        <Loader2 className="size-4 animate-spin" />
+        Submitting...
+      </>
+    ) : (
+      "Submit Application"
+    )}
+  </Button>
+
+  <p className="text-xs text-muted-foreground text-center">
+    By submitting this application, your information will be reviewed by Suissio Holdings
+    for hiring-related purposes.
+  </p>
+</div>
     </form>
   )
 }
