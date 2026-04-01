@@ -235,15 +235,35 @@ export default function ContactPage() {
                           />
                         </div>
 
-                        <p className="text-xs text-muted-foreground">
-                          By submitting this form, you consent to being contacted by Suissio Holdings 
-                          regarding your inquiry. View our <Link href="/privacy" className="underline hover:text-foreground">Privacy Policy</Link>.
-                        </p>
+                        <div className="space-y-4">
+  <div className="flex items-start space-x-3">
+    <input
+      id="sms-consent"
+      type="checkbox"
+      required
+      className="mt-1 h-4 w-4 rounded border-gray-300"
+    />
+    <Label htmlFor="sms-consent" className="text-sm leading-6 text-muted-foreground">
+      I agree to receive SMS messages from Suissio Holdings related to my inquiry,
+      customer care, appointment reminders, transaction updates, and service-related
+      communications. Message frequency may vary. Message and data rates may apply.
+      Reply STOP to opt out and HELP for help. Consent is not a condition of purchase.
+    </Label>
+  </div>
 
-                        <Button type="submit" size="lg" className="w-full bg-accent text-accent-foreground hover:bg-accent/90">
-                          Send Message
-                          <ArrowRight className="ml-2 w-4 h-4" />
-                        </Button>
+  <p className="text-xs text-muted-foreground">
+    Your information will be reviewed by Suissio Holdings for customer service and
+    business communication purposes. View our{" "}
+    <Link href="/privacy" className="underline hover:text-foreground">
+      Privacy Policy
+    </Link>.
+  </p>
+
+  <Button type="submit" size="lg" className="w-full bg-accent text-accent-foreground hover:bg-accent/90">
+    Send Message
+    <ArrowRight className="ml-2 w-4 h-4" />
+  </Button>
+</div>
                       </form>
                     </CardContent>
                   </Card>
