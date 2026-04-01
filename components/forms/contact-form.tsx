@@ -88,14 +88,7 @@ export function ContactForm({ variant = "default", className }: ContactFormProps
         </Select>
       </div>
 
-      <div className="space-y-2">
-        <Label htmlFor="message">Message</Label>
-        <Textarea 
-          id="message" 
-          placeholder="Tell us about your inquiry..."
-          className="min-h-[120px] resize-none"
-        />
-      </div>
+    
 
      <div className="space-y-2">
   <Label htmlFor="message">Message</Label>
