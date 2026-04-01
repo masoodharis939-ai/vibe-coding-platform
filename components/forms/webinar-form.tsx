@@ -84,20 +84,47 @@ export function WebinarForm({ className }: { className?: string }) {
         />
       </div>
 
-      <Button type="submit" className="w-full" size="lg" disabled={isSubmitting}>
-        {isSubmitting ? (
-          <>
-            <Loader2 className="size-4 animate-spin" />
-            Registering...
-          </>
-        ) : (
-          "Register for Webinar"
-        )}
-      </Button>
+    <div className="space-y-2">
+  <Label htmlFor="message">Message</Label>
+  <Textarea 
+    id="message" 
+    placeholder="Tell us about your inquiry..."
+    className="min-h-[120px] resize-none"
+  />
+</div>
 
-      <p className="text-xs text-muted-foreground text-center">
-        By registering, you agree to receive webinar information and related communications from Suissio Holdings.
-      </p>
+<div className="space-y-4">
+  <div className="flex items-start space-x-3">
+    <input
+      id="sms-consent"
+      type="checkbox"
+      required
+      className="mt-1 h-4 w-4 rounded border-gray-300"
+    />
+    <Label htmlFor="sms-consent" className="text-sm leading-6 text-muted-foreground">
+      I agree to receive SMS messages from Suissio Holdings related to my inquiry,
+      customer care, appointment reminders, transaction updates, and service-related
+      communications. Message frequency may vary. Message and data rates may apply.
+      Reply STOP to opt out and HELP for help. Consent is not a condition of purchase.
+    </Label>
+  </div>
+
+  <Button type="submit" className="w-full" size="lg" disabled={isSubmitting}>
+    {isSubmitting ? (
+      <>
+        <Loader2 className="size-4 animate-spin" />
+        Submitting...
+      </>
+    ) : (
+      "Register"
+    )}
+  </Button>
+
+  <p className="text-xs text-muted-foreground text-center">
+    By submitting this form, your information will be reviewed by Suissio Holdings for
+    customer service and business communication purposes.
+  </p>
+</div>
     </form>
   )
 }
