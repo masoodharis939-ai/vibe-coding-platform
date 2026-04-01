@@ -174,7 +174,7 @@ export function SellerForm({ className }: { className?: string }) {
     <Label htmlFor="sms-consent" className="text-sm leading-6 text-muted-foreground">
       I agree to receive SMS messages from Suissio Holdings related to my inquiry,
       customer care, appointment reminders, transaction updates, and service-related
-      communications. Message frequency may vary. Message and data rates may apply.
+      communication. Message frequency may vary. Message and data rates may apply.
       Reply STOP to opt out and HELP for help. Consent is not a condition of purchase.
     </Label>
   </div>
