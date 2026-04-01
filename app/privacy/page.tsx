@@ -118,6 +118,14 @@ export default function PrivacyPage() {
     By providing your phone number through our website form and checking the consent box, you agree to receive SMS messages from Suissio Holdings related to customer care, appointment reminders, transaction updates, and service-related communications. Message frequency may vary. Message and data rates may apply. Reply STOP to opt out and HELP for help. Consent is not a condition of purchase.
   </p>
 </div>
+              <div>
+  <h2 className="font-serif text-2xl text-foreground mb-4">SMS Privacy</h2>
+  <p className="text-muted-foreground leading-relaxed">
+    No mobile information will be shared with third parties/affiliates for marketing/promotional purposes.
+    All other categories exclude text messaging originator opt-in data and consent; this information will not
+    be shared with any third parties.
+  </p>
+</div>
               {/* Cookies */}
               <div>
                 <h2 className="font-serif text-2xl text-foreground mb-4">Cookies and Tracking Technologies</h2>
