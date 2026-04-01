@@ -129,7 +129,7 @@ export default function ContactPage() {
                     <div>
                       <h3 className="font-semibold mb-1">Email</h3>
                       <p className="text-muted-foreground">
-                        info@suissioholdings.com
+                        management@suissioholdings.com
                       </p>
                     </div>
                   </div>
