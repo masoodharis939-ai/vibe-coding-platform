@@ -112,6 +112,7 @@ export function Footer() {
             <p className="text-xs text-primary-foreground/40">
               Investment opportunities involve risk. Past performance does not guarantee future results.
             </p>
+            <script src="https://widgets.leadconnectorhq.com/loader.js" data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="6a65ab7da07fdd808a4ce434" data-source="WEB_USER"></script>
           </div>
         </div>
       </div>
