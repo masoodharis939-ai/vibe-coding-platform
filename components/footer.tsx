@@ -115,7 +115,6 @@ export function Footer() {
           </div>
         </div>
       </div>
-      <script src="https://widgets.leadconnectorhq.com/loader.js" data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="6a65ab7da07fdd808a4ce434"></script>
     </footer>
   )
 }
